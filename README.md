@@ -1,2 +1,23 @@
-# stock_forecating_api
-To develop and evaluate an integrated model that combines LSTM networks, sentiment analysis, and reinforcement learning to improve stock price forecasting and trading decisions.
+# Stock Forecasting API
+
+## Setup
+```bash
+git clone <your-repo>
+cd <repo>
+pip install -r requirements.txt
+python app.py
+```
+
+## Usage
+```json
+POST /predict
+{
+  "ticker": "AAPL"
+}
+```
+
+Returns JSON with `predicted_price`.
+
+## Notes
+- Put your trained model at model/lstm_model.h5
+- Use preprocessed data in data/aapl_data.csv
